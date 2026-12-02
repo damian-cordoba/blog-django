@@ -2,6 +2,8 @@
 
 Sitio profesional de **Damián Emiliano Cordoba**, analista de datos, desarrollado con **Django**.
 
+**Sitio publicado:** https://damiancordoba.pythonanywhere.com
+
 Nació como blog y trabajo final de la materia Python de la Diplomatura en Ciencia de Datos (versión entregada: etiqueta [`v1.0-entrega`](https://github.com/damian-cordoba/blog-django/tree/v1.0-entrega)). Hoy reúne:
 
 - **Servicios y casos de estudio**: qué problemas resuelvo para PyMEs y cómo los resolví, con el problema, la solución y los resultados de cada proyecto.
